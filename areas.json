@@ -1,0 +1,116 @@
+{
+  "areas": [
+    {
+      "id": "pessoal",
+      "label": "Pessoal"
+    },
+    {
+      "id": "carreira",
+      "label": "Carreira"
+    },
+    {
+      "id": "projetos",
+      "label": "Projetos"
+    },
+    {
+      "id": "financas",
+      "label": "Finanças"
+    },
+    {
+      "id": "saude",
+      "label": "Saúde e esporte"
+    },
+    {
+      "id": "relacionamento",
+      "label": "Relacionamento e família"
+    },
+    {
+      "id": "desenvolvimento",
+      "label": "Desenvolvimento pessoal"
+    },
+    {
+      "id": "independencia",
+      "label": "Independência"
+    },
+    {
+      "id": "longo-prazo",
+      "label": "Longo prazo"
+    }
+  ],
+  "metas": {
+    "1": "pessoal",
+    "2": "pessoal",
+    "3": "pessoal",
+    "4": "pessoal",
+    "5": "carreira",
+    "6": "carreira",
+    "7": "carreira",
+    "8": "carreira",
+    "9": "carreira",
+    "10": "carreira",
+    "11": "carreira",
+    "12": "carreira",
+    "13": "carreira",
+    "14": "carreira",
+    "15": "projetos",
+    "16": "projetos",
+    "17": "projetos",
+    "18": "projetos",
+    "19": "projetos",
+    "20": "projetos",
+    "21": "projetos",
+    "22": "projetos",
+    "23": "projetos",
+    "24": "financas",
+    "25": "financas",
+    "26": "financas",
+    "27": "financas",
+    "28": "financas",
+    "29": "financas",
+    "30": "financas",
+    "31": "financas",
+    "32": "saude",
+    "33": "saude",
+    "34": "saude",
+    "35": "saude",
+    "36": "saude",
+    "37": "saude",
+    "38": "saude",
+    "39": "saude",
+    "40": "saude",
+    "41": "relacionamento",
+    "42": "relacionamento",
+    "43": "relacionamento",
+    "44": "relacionamento",
+    "45": "relacionamento",
+    "46": "relacionamento",
+    "47": "relacionamento",
+    "48": "relacionamento",
+    "49": "desenvolvimento",
+    "50": "desenvolvimento",
+    "51": "desenvolvimento",
+    "52": "desenvolvimento",
+    "53": "desenvolvimento",
+    "54": "desenvolvimento",
+    "55": "desenvolvimento",
+    "56": "desenvolvimento",
+    "57": "desenvolvimento",
+    "58": "independencia",
+    "59": "independencia",
+    "60": "independencia",
+    "61": "independencia",
+    "62": "independencia",
+    "63": "independencia",
+    "64": "longo-prazo",
+    "65": "longo-prazo",
+    "66": "longo-prazo",
+    "67": "longo-prazo",
+    "68": "longo-prazo",
+    "69": "longo-prazo",
+    "70": "longo-prazo",
+    "71": "longo-prazo",
+    "72": "carreira",
+    "73": "carreira",
+    "74": "projetos"
+  }
+}

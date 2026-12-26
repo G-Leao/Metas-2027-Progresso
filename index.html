@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Metas 2027 — Progresso</title>
+<meta name="description" content="Progresso das metas de 2027 de Gustavo Leão Mota — só números, sem expor o conteúdo das metas.">
+<meta property="og:title" content="Metas 2027 — Progresso">
+<meta property="og:description" content="Acompanhe quantas metas de 2027 já foram cumpridas.">
+<meta property="og:type" content="website">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<main class="wrap">
+  <header class="topo">
+    <p class="kicker">Gustavo Leão Mota</p>
+    <h1>Metas 2027</h1>
+    <p class="sub">O conteúdo das metas é privado. Aqui aparece só o progresso — quantas já foram cumpridas e quantas seguem em andamento.</p>
+  </header>
+
+  <section class="hero" aria-label="Progresso geral">
+    <div class="anel" id="anel" role="img" aria-label="Percentual cumprido">
+      <svg viewBox="0 0 160 160" width="160" height="160">
+        <circle class="anel-fundo" cx="80" cy="80" r="68"></circle>
+        <circle class="anel-progresso" id="anel-progresso" cx="80" cy="80" r="68"></circle>
+      </svg>
+      <div class="anel-centro">
+        <span class="anel-pct" id="pct">–</span>
+        <span class="anel-rotulo">cumprido</span>
+      </div>
+    </div>
+    <div class="hero-numeros">
+      <p class="fracao"><strong id="cumpridas">–</strong> de <strong id="total">–</strong> metas cumpridas</p>
+      <div class="chips">
+        <span class="chip chip-ok"><span id="chip-cumpridas">–</span> cumpridas</span>
+        <span class="chip chip-andamento"><span id="chip-andamento">–</span> em andamento</span>
+      </div>
+      <p class="extras" id="extras" hidden></p>
+      <p class="atualizado" id="atualizado"></p>
+    </div>
+  </section>
+
+  <section class="cartao" id="secao-areas" aria-label="Progresso por área">
+    <h2>Progresso por área</h2>
+    <div id="areas"></div>
+  </section>
+
+  <section class="cartao" id="secao-historico" aria-label="Evolução ao longo do ano">
+    <h2>Evolução</h2>
+    <div id="historico"></div>
+    <p class="nota" id="historico-nota"></p>
+  </section>
+
+  <footer class="rodape">
+    <p>Meta sem prazo é fantasia. Com prazo, objetivo. Com plano, estratégia. Com ações, resultado.</p>
+  </footer>
+</main>
+<script src="app.js"></script>
+</body>
+</html>

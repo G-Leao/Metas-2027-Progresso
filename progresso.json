@@ -1,0 +1,73 @@
+{
+  "atualizadoEm": "2026-12-26",
+  "total": 74,
+  "cumpridas": 0,
+  "emAndamento": 74,
+  "percentual": 0,
+  "porArea": [
+    {
+      "area": "Pessoal",
+      "total": 4,
+      "cumpridas": 0,
+      "percentual": 0
+    },
+    {
+      "area": "Carreira",
+      "total": 12,
+      "cumpridas": 0,
+      "percentual": 0
+    },
+    {
+      "area": "Projetos",
+      "total": 10,
+      "cumpridas": 0,
+      "percentual": 0
+    },
+    {
+      "area": "Finanças",
+      "total": 8,
+      "cumpridas": 0,
+      "percentual": 0
+    },
+    {
+      "area": "Saúde e esporte",
+      "total": 9,
+      "cumpridas": 0,
+      "percentual": 0
+    },
+    {
+      "area": "Relacionamento e família",
+      "total": 8,
+      "cumpridas": 0,
+      "percentual": 0
+    },
+    {
+      "area": "Desenvolvimento pessoal",
+      "total": 9,
+      "cumpridas": 0,
+      "percentual": 0
+    },
+    {
+      "area": "Independência",
+      "total": 6,
+      "cumpridas": 0,
+      "percentual": 0
+    },
+    {
+      "area": "Longo prazo",
+      "total": 8,
+      "cumpridas": 0,
+      "percentual": 0
+    }
+  ],
+  "rotinaDias": 0,
+  "revisoes": 0,
+  "historico": [
+    {
+      "data": "2026-12-26",
+      "total": 74,
+      "cumpridas": 0,
+      "percentual": 0
+    }
+  ]
+}
