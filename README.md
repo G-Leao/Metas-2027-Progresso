@@ -33,23 +33,18 @@ _Atualizado em 26/12/2026._
 
 ## Como o progresso é atualizado
 
-1. Marco as metas no meu checklist privado e exporto o progresso em JSON.
-2. Rodo o gerador, que lê o exportado e grava **só contagens**:
+Automaticamente: quando marco uma meta no meu checklist privado, o GitHub
+Actions de lá conta os checkboxes e atualiza esta vitrine com **só números**
+— `progresso.json`, o bloco acima, o histórico e o mapa `areas.json`
+(apenas `id -> área`, sem texto das metas). Nenhum título, prazo ou plano
+de meta existe neste repositório. Se os números não mudaram, nenhum commit
+é feito aqui.
 
-   ```bash
-   node scripts/gerar-progresso.mjs ~/Downloads/metas-2027-progresso-AAAA-MM-DD.json
-   ```
-
-   Ele atualiza `progresso.json`, o bloco de números deste README e o
-   histórico de evolução. Nenhum título de meta é lido para a saída — o
-   mapa `areas.json` guarda apenas `id -> área`, sem texto das metas.
-3. Commit e push. A página e este README passam a mostrar os números novos.
-
-Se eu adicionar metas novas ao checklist privado, primeiro atualizo o mapa
-de áreas (extrai só `id -> área` do arquivo privado, descartando o resto):
+O gerador manual continua disponível como alternativa, a partir do progresso
+exportado da página do checklist privado:
 
 ```bash
-node scripts/gerar-progresso.mjs --atualizar-areas ../metas-2027/data.js
+node scripts/gerar-progresso.mjs ~/Downloads/metas-2027-progresso-AAAA-MM-DD.json
 ```
 
 Para esconder até a quebra por área, basta gerar com `--sem-areas`.
